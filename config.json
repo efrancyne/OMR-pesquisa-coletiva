@@ -1,0 +1,7 @@
+{
+  "threshold_params": {
+    "MIN_JUMP": 35,
+    "CONFIDENT_SURPLUS": 10,
+    "JUMP_DELTA": 35
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "pageDimensions": [845, 1280],
+  "bubbleDimensions": [20, 20],
+  "preProcessors": [
+    {
+      "name": "CropOnMarkers",
+      "options": {
+        "relativePath": "omr_marker.png",
+        "sheetToMarkerWidthRatio": 17
+      }
+    }
+  ],
+  "customLabels": {
+    "RollNumber": ["P1", "P2", "P3", "P4", "P5"]
+  },
+  "outputColumns": [
+    "RollNumber",
+    "B1_Q21", "B1_Q22", "B1_Q23", "B1_Q24",
+    "B2_Q01", "B2_Q02", "B2_Q03", "B2_Q04", "B2_Q05",
+    "B2_Q06", "B2_Q07", "B2_Q08", "B2_Q09", "B2_Q10",
+    "B2_Q11", "B2_Q12", "B2_Q13", "B2_Q14", "B2_Q15",
+    "B3_Q01", "B3_Q02", "B3_Q03", "B3_Q04", "B3_Q05",
+    "B3_Q06", "B3_Q07", "B3_Q08", "B3_Q09", "B3_Q10",
+    "B3_Q11", "B3_Q12", "B3_Q13", "B3_Q14", "B3_Q15",
+    "B3_Q16", "B3_Q17", "B3_Q18", "B3_Q19", "B3_Q20",
+    "B3_Q21", "B3_Q22", "B3_Q23", "B3_Q24", "B3_Q25",
+    "B3_Q26", "B3_Q27", "B3_Q28", "B3_Q29", "B3_Q30",
+    "B3_Q31", "B3_Q32", "B3_Q33", "B3_Q34", "B3_Q35",
+    "B3_Q36", "B3_Q37", "B3_Q38", "B3_Q39", "B3_Q40", "B3_Q41"
+  ],
+  "fieldBlocks": {
+    "bloco1": {
+      "fieldType": "QTYPE_MCQ5",
+      "bubbleValues": ["1", "2", "3", "4", "5"],
+      "origin": [180, 17],
+      "fieldLabels": [
+        "B1_Q21", "B1_Q22", "B1_Q23", "B1_Q24",
+        "B2_Q01", "B2_Q02", "B2_Q03", "B2_Q04", "B2_Q05",
+        "B2_Q06", "B2_Q07", "B2_Q08", "B2_Q09", "B2_Q10",
+        "B2_Q11", "B2_Q12", "B2_Q13", "B2_Q14", "B2_Q15"
+      ],
+      "bubblesGap": 29,
+      "labelsGap": 30.8
+    },
+    "bloco2": {
+      "fieldType": "QTYPE_MCQ5",
+      "bubbleValues": ["1", "2", "3", "4", "5"],
+      "origin": [574, 17],
+      "fieldLabels": [
+        "B3_Q01", "B3_Q02", "B3_Q03", "B3_Q04", "B3_Q05",
+        "B3_Q06", "B3_Q07", "B3_Q08", "B3_Q09", "B3_Q10",
+        "B3_Q11", "B3_Q12", "B3_Q13", "B3_Q14", "B3_Q15",
+        "B3_Q16", "B3_Q17", "B3_Q18", "B3_Q19", "B3_Q20",
+        "B3_Q21", "B3_Q22", "B3_Q23", "B3_Q24", "B3_Q25",
+        "B3_Q26", "B3_Q27", "B3_Q28", "B3_Q29", "B3_Q30",
+        "B3_Q31", "B3_Q32", "B3_Q33", "B3_Q34", "B3_Q35",
+        "B3_Q36", "B3_Q37", "B3_Q38", "B3_Q39", "B3_Q40", "B3_Q41"
+      ],
+      "bubblesGap": 29.5,
+      "labelsGap": 30.8
+    },
+    "bloco3": {
+      "fieldType": "QTYPE_INT",
+      "origin": [95, 940],
+      "fieldLabels": ["P1", "P2", "P3", "P4", "P5"],
+      "bubblesGap": 31,
+      "labelsGap": 30.5
+    }
+  }
+}
